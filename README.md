@@ -1,7 +1,49 @@
-## Hi there 👋
+# Hi 👋 I'm Dhruv Rawat 
+
+🎓 BTech CSE (Artificial Intelligence) Student  
+💻 Programmer |   AI Learner  
+
+---
+
+## 🚀 Skills
+
+- C++
+- Python
+- Data Structures & Algorithms
+- Git & GitHub
+  
+
+---
+
+## 📚 Currently Learning
+
+- Advanced C++
+- Data Structures & Algorithms
+- Machine Learning
+
+---
+
+## 🧠 Interests
+
+- Artificial Intelligence
+- Systems Programming
+- Open Source
+
+---
+
+## 📂 Projects
+- Fire and Smoke Detection System (ICT Workshop Project)
+  
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/TusharAmbuj
+- LinkedIn: https://www.linkedin.com/in/tusharrajambuj
 
 <!--
-**DeveDhruvRawat/DeveDhruvRawat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**TusharAmbuj/TusharAmbuj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
