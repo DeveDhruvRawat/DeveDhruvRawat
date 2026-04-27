@@ -32,15 +32,15 @@
 ---
 
 ## 📂 Projects
-- Fire and Smoke Detection System (ICT Workshop Project)
+- Smart Street Light  (ICT Workshop Project)
   
 
 ---
 
 ## 📫 Contact
 
-- GitHub: https://github.com/TusharAmbuj
-- LinkedIn: https://www.linkedin.com/in/tusharrajambuj
+- GitHub: https://github.com/DeveDhruvRawat/DeveDhruvRawat
+- LinkedIn: https://www.linkedin.com/in/dhruv-rawat-7a7b543a6/
 
 <!--
 **TusharAmbuj/TusharAmbuj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
